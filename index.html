@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Portafolio Pedro Claro</title>
-<meta name="description" content="Portafolio de Pedro Claro: proyectos del Taller de Interfaces de la Universidad Adolfo Ibáñez.">
+<meta name="description" content="Portafolio de Pedro Claro: proyectos del Taller de Diseño de Interfaces UAI 2026, ordenados por unidad (sonoras, físicas y gráficas).">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=JetBrains+Mono:wght@500&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
@@ -81,6 +81,20 @@
   .shot svg{width:100%;height:100%;display:block}
   .sec-head.sub{margin-top:64px}
 .nuevo{display:inline-block;margin:0 0 22px;padding:10px 16px;border:1px solid #6fd3ff;border-radius:999px;color:#6fd3ff;text-decoration:none;font-family:inherit;font-size:15px}.nuevo:hover{background:#6fd3ff;color:#111}
+
+  .units{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin:8px 0 22px}
+  .units a{display:flex;flex-direction:column;gap:4px;padding:16px 18px;border:1px solid var(--line);border-radius:12px;text-decoration:none;color:var(--text);background:#141416;transition:border-color .2s}
+  .units a:hover{border-color:var(--accent)}
+  .units b{font-family:'JetBrains Mono',monospace;font-size:12px;color:var(--accent)}
+  .units strong{font-family:'Space Grotesk',sans-serif;font-size:19px}
+  .units small{color:var(--dim);font-size:13px}
+  .howto{color:var(--dim);font-size:14.5px;line-height:1.6;margin:0}
+  .howto b{color:var(--text);font-weight:600}
+  .unit{margin-top:72px;scroll-margin-top:16px}
+  .sec-head h2 em{font-style:normal;font-family:'JetBrains Mono',monospace;font-size:14px;color:var(--gold);margin-right:10px;vertical-align:middle}
+  .unit-desc{color:var(--dim);font-size:15px;line-height:1.6;margin:-8px 0 24px;max-width:70ch}
+  .btn.vid{border-color:color-mix(in srgb,var(--accent) 50%,var(--line))}
+  @media (max-width:720px){.units{grid-template-columns:1fr} nav .links{gap:14px;flex-wrap:wrap}}
 </style>
 </head>
 <body>
@@ -89,24 +103,131 @@
   <nav>
     <a class="logo" href="#">Pedro Claro<span>.</span></a>
     <div class="links">
-      <a href="#proyectos">Proyectos</a>
+      <a href="#u1">U1 Sonoras</a>
+      <a href="#u2">U2 Físicas</a>
+      <a href="#u3">U3 Gráficas</a>
       <a href="https://github.com/pclarow" target="_blank" rel="noopener">GitHub ↗</a>
     </div>
   </nav>
 
   <header>
-    <p class="tag">// taller de interfaces — universidad adolfo ibáñez</p>
+    <p class="tag">// taller de diseño de interfaces — universidad adolfo ibáñez — 2026</p>
     <h1>Pedro Claro<br><span>Portafolio de interfaces</span></h1>
-    <p class="lede">Proyectos donde la interacción va más allá de la pantalla: objetos físicos con Arduino, sonido generado en tiempo real, visión por computador con la mano, realidad aumentada y virtual, y análisis de interfaces cotidianas.</p>
-    <a class="nuevo" href="#camanchaca">✦ Nuevo: Atrapa la Camanchaca — Unidad 3 →</a>
-    <div class="chips">
-      <span>Arduino</span><span>Web Audio API</span><span>Web Serial</span><span>Max/MSP</span><span>HTML · CSS · JS</span><span>Impresión 3D</span><span>MediaPipe</span><span>A-Frame · WebXR</span><span>AR.js</span>
+    <p class="lede">Diez proyectos del semestre, ordenados por unidad: interfaces que se escuchan, objetos que se tocan e imágenes que responden al cuerpo.</p>
+    <div class="units">
+      <a href="#u1" style="--accent:#f2a65a"><b>01</b><strong>Interfaces Sonoras</strong><small>4 proyectos · Web Audio, Max/MSP</small></a>
+      <a href="#u2" style="--accent:#e8832a"><b>02</b><strong>Interfaces Físicas</strong><small>2 proyectos · Arduino, impresión 3D</small></a>
+      <a href="#u3" style="--accent:#6fd3ff"><b>03</b><strong>Interfaces Gráficas</strong><small>4 proyectos · MediaPipe, AR, A-Frame</small></a>
     </div>
+    <p class="howto">Cada ficha tiene tres accesos: <b>Ver proyecto</b> (la obra funcionando), <b>▶ Video</b> (demostración) y <b>Documentación</b> (el repositorio con README, proceso y código).</p>
   </header>
 
-  <div class="sec-head" id="proyectos"><h2>Proyectos</h2><span>10 trabajos · 2026</span></div>
+  <section id="u1" class="unit">
+  <div class="sec-head"><h2><em>Unidad 1</em> Interfaces Sonoras</h2><span>4 proyectos</span></div>
+  <p class="unit-desc">El sonido como información y como material: análisis de una interfaz cotidiana, un juego de escucha, un sintetizador y la sonificación de datos.</p>
+  <div class="grid">
+    <article class="card" style="--accent:#4a90d9">
+      <div class="bar"><span class="dots"><i></i><i></i><i></i></span><span class="file">Interfaz — Electrodomésticos</span><span class="n">01</span></div>
+      <div class="body">
+        <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="3" width="16" height="18" rx="3"/><path d="M8 8h8"/><circle cx="8" cy="12.5" r="0.6" fill="currentColor"/><circle cx="12" cy="12.5" r="0.6" fill="currentColor"/><path d="M7 16.5h10"/></svg></div>
+        <div class="tags"><span>Análisis de interfaz</span><span>Entradas y salidas</span></div>
+        <h3>Análisis de Interfaz — Freidora de Aire Oster</h3>
+        <p>Lámina gráfica que identifica y clasifica las entradas y salidas de un electrodoméstico cotidiano: botones táctiles, asa de la cesta, ventana de visualización, señal sonora y más, cada una tipificada como física, visual o acústica.</p>
+        <div class="actions">
+          <a class="btn fill" href="https://pclarow.github.io/Interfaz-1-Electrodomesticos/" target="_blank" rel="noopener">Ver proyecto</a>
+          <a class="btn line vid" href="https://pclarow.github.io/Interfaz-1-Electrodomesticos/video.mp4" target="_blank" rel="noopener">▶ Video</a>
+          <a class="btn line" href="https://github.com/Pclarow/Interfaz-1-Electrodomesticos#readme" target="_blank" rel="noopener">Documentación</a>
+        </div>
+      </div>
+    </article>
 
-  <!-- Destacado: Atrapa la Camanchaca (Unidad 3) -->
+    <article class="card" style="--accent:#4fb85e">
+      <div class="bar"><span class="dots"><i></i><i></i><i></i></span><span class="file">Experiencia interactiva</span><span class="n">02</span></div>
+      <div class="body">
+        <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 4 L4 12 L4 18 A2 2 0 0 0 6 20 L18 20 A2 2 0 0 0 20 18 L20 12 L16 4 Z"/><circle cx="9" cy="14" r="1.6"/><path d="M14.5 12.5 L17.5 12.5 M16 11 L16 14"/></svg></div>
+        <div class="tags"><span>HTML · CSS · JS</span><span>Audio interactivo</span></div>
+        <h3>Sonidos de los Animales</h3>
+        <p>Juego educativo donde el sonido es la mecánica: ocho animales grabados en .wav para explorar y luego adivinar cuál suena, con 10 segundos por ronda, puntaje y sonidos de acierto y error.</p>
+        <div class="actions">
+          <a class="btn fill" href="https://pclarow.github.io/juego-11-08/" target="_blank" rel="noopener">Ver proyecto</a>
+          <a class="btn line vid" href="https://pclarow.github.io/juego-11-08/video.mp4" target="_blank" rel="noopener">▶ Video</a>
+          <a class="btn line" href="https://github.com/Pclarow/juego-11-08#readme" target="_blank" rel="noopener">Documentación</a>
+        </div>
+      </div>
+    </article>
+
+    <article class="card" style="--accent:#f2a65a">
+      <div class="bar"><span class="dots"><i></i><i></i><i></i></span><span class="file">Sintetizador Final</span><span class="n">03</span></div>
+      <div class="body">
+        <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 20 V10 M12 20 V4 M18 20 V13"/><circle cx="6" cy="14" r="1.8" fill="currentColor" stroke="none"/><circle cx="12" cy="8" r="1.8" fill="currentColor" stroke="none"/><circle cx="18" cy="17" r="1.8" fill="currentColor" stroke="none"/></svg></div>
+        <div class="tags"><span>Max/MSP</span><span>Síntesis en tiempo real</span></div>
+        <h3>Síntesis y Control Sonoro en Max/MSP</h3>
+        <p>Sintetizador construido en Max/MSP con interfaz gráfica en Presentation Mode: disparo, sostenido y control de volumen en tiempo real, documentado en video.</p>
+        <div class="actions">
+          <a class="btn fill" href="https://pclarow.github.io/Sintetizador-Final/" target="_blank" rel="noopener">Ver proyecto</a>
+          <a class="btn line vid" href="https://www.youtube.com/watch?v=jre4w6un1vU" target="_blank" rel="noopener">▶ Video</a>
+          <a class="btn line" href="https://github.com/Pclarow/Sintetizador-Final#readme" target="_blank" rel="noopener">Documentación</a>
+        </div>
+      </div>
+    </article>
+
+    <article class="card" style="--accent:#6fd6c4">
+      <div class="bar"><span class="dots"><i></i><i></i><i></i></span><span class="file">Sonificación de Imágenes</span><span class="n">04</span></div>
+      <div class="body">
+        <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="12" height="12" rx="2"/><circle cx="7" cy="8" r="1.3"/><path d="M4 14 L8.5 10.5 L11 12.5 L15 9"/><path d="M18 8 v8 M20.5 9.5 v5 M15.5 10.5 v3"/></svg></div>
+        <div class="tags"><span>Web Audio API</span><span>Sonificación</span></div>
+        <h3>Sonificación de Datos e Imágenes</h3>
+        <p>Dos módulos interactivos: los datos del sistema solar traducidos a notas musicales, y una imagen que se explora escuchándola en tiempo real, con paneo, volumen y timbre controlados por el cursor.</p>
+        <div class="actions">
+          <a class="btn fill" href="https://pclarow.github.io/Sonificac-on-de-imagenes/" target="_blank" rel="noopener">Ver proyecto</a>
+          <a class="btn line vid" href="https://pclarow.github.io/Sonificac-on-de-imagenes/video.mp4" target="_blank" rel="noopener">▶ Video</a>
+          <a class="btn line" href="https://github.com/Pclarow/Sonificac-on-de-imagenes#readme" target="_blank" rel="noopener">Documentación</a>
+        </div>
+      </div>
+    </article>
+  </div>
+  </section>
+
+  <section id="u2" class="unit">
+  <div class="sec-head"><h2><em>Unidad 2</em> Interfaces Físicas</h2><span>2 proyectos</span></div>
+  <p class="unit-desc">Objetos que se tocan: electrónica con Arduino, carcasas impresas en 3D y una interfaz web conectada por Web Serial.</p>
+  <article class="card featured" style="--accent:#e8832a">
+    <div class="shot"><img src="https://pclarow.github.io/mini-deck-casero/01_producto_final.jpg" alt="Mini Deck: controlador DJ blanco impreso en 3D con arcades azul y blanco, perilla, botón y crossfader"></div>
+    <div>
+      <div class="bar"><span class="dots"><i></i><i></i><i></i></span><span class="file">Mini Deck — controlador físico</span><span class="n">05</span></div>
+      <div class="body">
+        <div class="tags"><span>Arduino</span><span>Web Serial</span><span>Web Audio</span><span>Impresión 3D</span></div>
+        <h3>Mini Deck</h3>
+        <p>Controlador DJ físico de un canal: dos botones arcade, un efecto, un filtro y un crossfader. La electrónica va soldada en un shield y una interfaz web convierte cada gesto en música en vivo.</p>
+        <div class="actions">
+          <a class="btn fill" href="https://pclarow.github.io/mini-deck-casero/" target="_blank" rel="noopener">Ver proyecto</a>
+          <a class="btn line vid" href="https://youtube.com/shorts/lWUqFrEio6M" target="_blank" rel="noopener">▶ Video</a>
+          <a class="btn line" href="https://github.com/Pclarow/mini-deck-casero#readme" target="_blank" rel="noopener">Documentación</a>
+        </div>
+      </div>
+    </div>
+  </article>
+
+  <article class="card featured" style="--accent:#9b7bff">
+    <div class="shot"><img src="https://pclarow.github.io/lampara-reactiva/img/render_hero.jpg" alt="Lámpara reactiva al sonido: torre con 9 LEDs de colores difuminados por una lámina impresa en 3D"></div>
+    <div>
+      <div class="bar"><span class="dots"><i></i><i></i><i></i></span><span class="file">Lámpara reactiva — luz y sonido</span><span class="n">06</span></div>
+      <div class="body">
+        <div class="tags"><span>Arduino</span><span>LEDs WS2812B</span><span>Web Serial</span><span>Web Audio</span><span>Impresión 3D</span></div>
+        <h3>Lámpara reactiva al sonido <span class="new">EN EQUIPO</span></h3>
+        <p>Torre de 9 LEDs que escucha el audio del computador y lo convierte en luz: el navegador analiza volumen, frecuencias y ritmo, el Arduino enciende los LEDs y una lámina impresa en 3D difumina la luz. Con botones touch escondidos en la tapa. Proyecto en equipo con José y J. Domingo Pastorino.</p>
+        <div class="actions">
+          <a class="btn fill" href="https://pclarow.github.io/lampara-reactiva/" target="_blank" rel="noopener">Ver proyecto</a>
+          <a class="btn line" href="https://github.com/Pclarow/lampara-reactiva#readme" target="_blank" rel="noopener">Documentación</a>
+        </div>
+      </div>
+    </div>
+  </article>
+  </section>
+
+  <section id="u3" class="unit">
+  <div class="sec-head"><h2><em>Unidad 3</em> Interfaces Gráficas</h2><span>proyecto final + 3 módulos</span></div>
+  <p class="unit-desc">El cuerpo como control: visión por computador con la mano, realidad aumentada y realidad virtual.</p>
   <article id="camanchaca" class="card featured" style="--accent:#6fd3ff">
     <div class="shot"><svg viewBox="0 0 600 420" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Ilustración: niebla del mar atrapada por una malla en un cerro del desierto, con gotas cayendo a un estanque">
         <defs>
@@ -138,13 +259,13 @@
         <p>Pieza interactiva para el concurso Chile Re-Descubre sobre el atrapanieblas, invento del físico chileno Carlos Espinosa. Tu mano, detectada por la cámara, es la malla que atrapa la niebla del desierto y llena el estanque de Chungungo mientras se cuenta la historia.</p>
         <div class="actions">
           <a class="btn fill" href="https://pclarow.github.io/atrapa-la-camanchaca/" target="_blank" rel="noopener">Ver proyecto</a>
-          <a class="btn line" href="https://github.com/Pclarow/atrapa-la-camanchaca" target="_blank" rel="noopener">Código</a>
+          <a class="btn line vid" href="https://youtu.be/foksx6VJ_vg" target="_blank" rel="noopener">▶ Video</a>
+          <a class="btn line" href="https://github.com/Pclarow/atrapa-la-camanchaca#readme" target="_blank" rel="noopener">Documentación</a>
         </div>
       </div>
     </div>
   </article>
 
-  <div class="sec-head sub"><h2>Ejercicios · Unidad 3</h2><span>Interfaces gráficas · 3 módulos</span></div>
   <div class="grid3">
     <article class="card" style="--accent:#ffd166">
       <div class="bar"><span class="dots"><i></i><i></i><i></i></span><span class="file">Módulo 01 — MediaPipe</span><span class="n">08</span></div>
@@ -155,7 +276,7 @@
         <p>La cámara detecta los 21 puntos de la mano, dibuja su esqueleto y cuenta cuántos dedos están levantados.</p>
         <div class="actions">
           <a class="btn fill" href="https://pclarow.github.io/mediapipe-manos/" target="_blank" rel="noopener">Ver proyecto</a>
-          <a class="btn line" href="https://github.com/Pclarow/mediapipe-manos" target="_blank" rel="noopener">Código</a>
+          <a class="btn line" href="https://github.com/Pclarow/mediapipe-manos#readme" target="_blank" rel="noopener">Documentación</a>
         </div>
       </div>
     </article>
@@ -168,7 +289,7 @@
         <p>La mano funciona como marcador universal: la cámara la detecta, le dibuja una flecha roja y encima aparece un modelo 3D animado que sigue su posición, tamaño y giro. No hace falta imprimir nada.</p>
         <div class="actions">
           <a class="btn fill" href="https://pclarow.github.io/realidad-aumentada/" target="_blank" rel="noopener">Ver proyecto</a>
-          <a class="btn line" href="https://github.com/Pclarow/realidad-aumentada" target="_blank" rel="noopener">Código</a>
+          <a class="btn line" href="https://github.com/Pclarow/realidad-aumentada#readme" target="_blank" rel="noopener">Documentación</a>
         </div>
       </div>
     </article>
@@ -176,115 +297,21 @@
       <div class="bar"><span class="dots"><i></i><i></i><i></i></span><span class="file">Módulo 03 — A-Frame</span><span class="n">10</span></div>
       <div class="body">
         <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/></svg></div>
-        <div class="tags"><span>A-Frame</span><span>Juego 3D</span><span>Web Audio</span></div>
+        <div class="tags"><span>A-Frame</span><span>WebXR</span><span>Realidad virtual</span></div>
         <h3>Meteoritos en Atacama</h3>
-        <p>Juego 3D en el desierto de noche: caen meteoritos encendidos y hay que batearlos antes de que choquen. Se apunta con la mirada y se batea con clic o toque; al centro es ¡jonrón!</p>
+        <p>Juego 3D en el desierto de noche: caen meteoritos encendidos y hay que batearlos antes de que choquen. Se juega en el navegador o con anteojos de realidad virtual (Meta Quest 2), bateando con el brazo de verdad.</p>
         <div class="actions">
           <a class="btn fill" href="https://pclarow.github.io/aframe-cielo/" target="_blank" rel="noopener">Jugar</a>
-          <a class="btn line" href="https://github.com/Pclarow/aframe-cielo" target="_blank" rel="noopener">Código</a>
+          <a class="btn line vid" href="https://pclarow.github.io/aframe-cielo/video.mp4" target="_blank" rel="noopener">▶ Video</a>
+          <a class="btn line" href="https://github.com/Pclarow/aframe-cielo#readme" target="_blank" rel="noopener">Documentación</a>
         </div>
       </div>
     </article>
   </div>
-
-  <div class="sec-head sub"><h2>Otros proyectos</h2><span>2026</span></div>
-
-  <!-- Destacado: Mini Deck -->
-  <article class="card featured" style="--accent:#e8832a">
-    <div class="shot"><img src="https://pclarow.github.io/mini-deck-casero/01_producto_final.jpg" alt="Mini Deck: controlador DJ blanco impreso en 3D con arcades azul y blanco, perilla, botón y crossfader"></div>
-    <div>
-      <div class="bar"><span class="dots"><i></i><i></i><i></i></span><span class="file">Mini Deck — controlador físico</span><span class="n">05</span></div>
-      <div class="body">
-        <div class="tags"><span>Arduino</span><span>Web Serial</span><span>Web Audio</span><span>Impresión 3D</span></div>
-        <h3>Mini Deck <span class="new">NUEVO</span></h3>
-        <p>Controlador DJ físico de un canal: dos botones arcade, un efecto, un filtro y un crossfader. La electrónica va soldada en un shield y una interfaz web convierte cada gesto en música en vivo.</p>
-        <div class="actions">
-          <a class="btn fill" href="https://pclarow.github.io/mini-deck-casero/" target="_blank" rel="noopener">Ver proyecto</a>
-          <a class="btn line" href="https://github.com/Pclarow/mini-deck-casero" target="_blank" rel="noopener">Código</a>
-        </div>
-      </div>
-    </div>
-  </article>
-
-  <!-- Destacado: Lámpara reactiva -->
-  <article class="card featured" style="--accent:#9b7bff">
-    <div class="shot"><img src="https://pclarow.github.io/lampara-reactiva/img/render_hero.jpg" alt="Lámpara reactiva al sonido: torre con 9 LEDs de colores difuminados por una lámina impresa en 3D"></div>
-    <div>
-      <div class="bar"><span class="dots"><i></i><i></i><i></i></span><span class="file">Lámpara reactiva — luz y sonido</span><span class="n">06</span></div>
-      <div class="body">
-        <div class="tags"><span>Arduino</span><span>LEDs WS2812B</span><span>Web Serial</span><span>Web Audio</span><span>Impresión 3D</span></div>
-        <h3>Lámpara reactiva al sonido <span class="new">EN EQUIPO</span></h3>
-        <p>Torre de 9 LEDs que escucha el audio del computador y lo convierte en luz: el navegador analiza volumen, frecuencias y ritmo, el Arduino enciende los LEDs y una lámina impresa en 3D difumina la luz. Con botones touch escondidos en la tapa. Proyecto en equipo con José y J. Domingo Pastorino.</p>
-        <div class="actions">
-          <a class="btn fill" href="https://pclarow.github.io/lampara-reactiva/" target="_blank" rel="noopener">Ver proyecto</a>
-          <a class="btn line" href="https://github.com/Pclarow/lampara-reactiva" target="_blank" rel="noopener">Código</a>
-        </div>
-      </div>
-    </div>
-  </article>
-
-  <div class="grid">
-
-    <article class="card" style="--accent:#4a90d9">
-      <div class="bar"><span class="dots"><i></i><i></i><i></i></span><span class="file">Interfaz — Electrodomésticos</span><span class="n">01</span></div>
-      <div class="body">
-        <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="3" width="16" height="18" rx="3"/><path d="M8 8h8"/><circle cx="8" cy="12.5" r="0.6" fill="currentColor"/><circle cx="12" cy="12.5" r="0.6" fill="currentColor"/><path d="M7 16.5h10"/></svg></div>
-        <div class="tags"><span>Lámina gráfica</span><span>Análisis de interfaz</span></div>
-        <h3>Análisis de Interfaz — Freidora de Aire Oster</h3>
-        <p>Lámina gráfica que identifica y clasifica las entradas y salidas de un electrodoméstico cotidiano: botones táctiles, asa de la cesta, ventana de visualización, señal sonora y más, cada una tipificada como física, visual o acústica.</p>
-        <div class="actions">
-          <a class="btn fill" href="https://pclarow.github.io/Interfaz-1-Electrodomesticos/" target="_blank" rel="noopener">Ver proyecto</a>
-          <a class="btn line" href="https://github.com/Pclarow/Interfaz-1-Electrodomesticos" target="_blank" rel="noopener">Código</a>
-        </div>
-      </div>
-    </article>
-
-    <article class="card" style="--accent:#4fb85e">
-      <div class="bar"><span class="dots"><i></i><i></i><i></i></span><span class="file">Experiencia Interactiva</span><span class="n">02</span></div>
-      <div class="body">
-        <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 4 L4 12 L4 18 A2 2 0 0 0 6 20 L18 20 A2 2 0 0 0 20 18 L20 12 L16 4 Z"/><circle cx="9" cy="14" r="1.6"/><path d="M14.5 12.5 L17.5 12.5 M16 11 L16 14"/></svg></div>
-        <div class="tags"><span>HTML · CSS · JS</span><span>Audio interactivo</span></div>
-        <h3>Experiencia Educativa Interactiva</h3>
-        <p>Aplicación web donde el sonido es el eje central de una mecánica lúdica: material de audio editado y procesado, integrado en una experiencia interactiva pensada para jugarse en el navegador.</p>
-        <div class="actions">
-          <a class="btn fill" href="https://pclarow.github.io/juego-11-08/" target="_blank" rel="noopener">Ver proyecto</a>
-          <a class="btn line" href="https://github.com/Pclarow/juego-11-08" target="_blank" rel="noopener">Código</a>
-        </div>
-      </div>
-    </article>
-
-    <article class="card" style="--accent:#f2a65a">
-      <div class="bar"><span class="dots"><i></i><i></i><i></i></span><span class="file">Sintetizador Final</span><span class="n">03</span></div>
-      <div class="body">
-        <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 20 V10 M12 20 V4 M18 20 V13"/><circle cx="6" cy="14" r="1.8" fill="currentColor" stroke="none"/><circle cx="12" cy="8" r="1.8" fill="currentColor" stroke="none"/><circle cx="18" cy="17" r="1.8" fill="currentColor" stroke="none"/></svg></div>
-        <div class="tags"><span>Max/MSP</span><span>Síntesis en tiempo real</span></div>
-        <h3>Síntesis y Control Sonoro en Max/MSP</h3>
-        <p>Sintetizador construido en Max/MSP con interfaz gráfica en Presentation Mode: disparo, sostenido y control de volumen en tiempo real, documentado en video.</p>
-        <div class="actions">
-          <a class="btn fill" href="https://pclarow.github.io/Sintetizador-Final/" target="_blank" rel="noopener">Ver proyecto</a>
-          <a class="btn line" href="https://github.com/Pclarow/Sintetizador-Final" target="_blank" rel="noopener">Código</a>
-        </div>
-      </div>
-    </article>
-
-    <article class="card" style="--accent:#6fd6c4">
-      <div class="bar"><span class="dots"><i></i><i></i><i></i></span><span class="file">Sonificación de Imágenes</span><span class="n">04</span></div>
-      <div class="body">
-        <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="12" height="12" rx="2"/><circle cx="7" cy="8" r="1.3"/><path d="M4 14 L8.5 10.5 L11 12.5 L15 9"/><path d="M18 8 v8 M20.5 9.5 v5 M15.5 10.5 v3"/></svg></div>
-        <div class="tags"><span>Web Audio API</span><span>Sonificación</span></div>
-        <h3>Sonificación de Datos e Imágenes</h3>
-        <p>Dos módulos interactivos: los datos del sistema solar traducidos a notas musicales, y una imagen que se explora escuchándola en tiempo real, con paneo, volumen y timbre controlados por el cursor.</p>
-        <div class="actions">
-          <a class="btn fill" href="https://pclarow.github.io/Sonificac-on-de-imagenes/" target="_blank" rel="noopener">Ver proyecto</a>
-          <a class="btn line" href="https://github.com/Pclarow/Sonificac-on-de-imagenes" target="_blank" rel="noopener">Código</a>
-        </div>
-      </div>
-    </article>
-
-  </div>
+  </section>
 
   <footer>
-    <span>Portafolio del Taller de Interfaces — Universidad Adolfo Ibáñez, 2026 — Jorge Forero.</span>
+    <span>Pedro Claro · Taller de Diseño de Interfaces — Universidad Adolfo Ibáñez, 2026 · Prof. Jorge Forero.</span>
     <a href="https://github.com/pclarow" target="_blank" rel="noopener">github.com/pclarow</a>
   </footer>
 
